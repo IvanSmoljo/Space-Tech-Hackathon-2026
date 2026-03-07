@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 4%;
+    --foreground: 180 30% 92%;
+
+    --card: 220 20% 7%;
+    --card-foreground: 180 100% 90%;
+
+    --popover: 220 20% 7%;
+    --popover-foreground: 180 100% 90%;
+
+    --primary: 180 100% 50%;
+    --primary-foreground: 220 20% 4%;
+
+    --secondary: 160 100% 40%;
+    --secondary-foreground: 220 20% 4%;
+
+    --muted: 220 15% 12%;
+    --muted-foreground: 180 15% 65%;
+
+    --accent: 280 100% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 90% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 180 40% 15%;
+    --input: 220 15% 12%;
+    --ring: 180 100% 50%;
+
+    --radius: 0.5rem;
+
+    --neon-green: 140 100% 50%;
+    --neon-red: 0 100% 55%;
+    --neon-amber: 40 100% 55%;
+    --neon-cyan: 180 100% 50%;
+
+    --sidebar-background: 220 20% 6%;
+    --sidebar-foreground: 180 100% 90%;
+    --sidebar-primary: 180 100% 50%;
+    --sidebar-primary-foreground: 220 20% 4%;
+    --sidebar-accent: 220 15% 12%;
+    --sidebar-accent-foreground: 180 100% 90%;
+    --sidebar-border: 180 40% 15%;
+    --sidebar-ring: 180 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-mono;
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Orbitron', sans-serif;
+  }
+
+  .glow-cyan {
+    text-shadow: 0 0 10px hsl(180 100% 50% / 0.8), 0 0 30px hsl(180 100% 50% / 0.4);
+  }
+
+  .glow-green {
+    text-shadow: 0 0 10px hsl(140 100% 50% / 0.8), 0 0 30px hsl(140 100% 50% / 0.4);
+  }
+
+  .glow-red {
+    text-shadow: 0 0 10px hsl(0 100% 55% / 0.8), 0 0 30px hsl(0 100% 55% / 0.4);
+  }
+
+  .border-glow {
+    box-shadow: 0 0 8px hsl(180 100% 50% / 0.2), inset 0 0 8px hsl(180 100% 50% / 0.05);
+  }
+
+  .border-glow-green {
+    box-shadow: 0 0 8px hsl(140 100% 50% / 0.2), inset 0 0 8px hsl(140 100% 50% / 0.05);
+  }
+
+  .border-glow-red {
+    box-shadow: 0 0 8px hsl(0 100% 55% / 0.3), inset 0 0 8px hsl(0 100% 55% / 0.05);
+  }
+
+  .scanline {
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      hsl(180 100% 50% / 0.03) 2px,
+      hsl(180 100% 50% / 0.03) 4px
+    );
+  }
+
+  .panel-bg {
+    @apply bg-card/90 border border-border rounded-lg border-glow scanline backdrop-blur-md;
+  }
+}
