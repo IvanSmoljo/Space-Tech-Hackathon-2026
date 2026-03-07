@@ -1,0 +1,19 @@
+# Ignore the current working project materials that should stay out of this GitHub-facing repo.
+/.github/
+/.venv/
+/AGENTS.md
+/ARCHITECTURE.md
+/LACE_project.md
+/PROJECT_SPEC.md
+/Pitch.md
+/TASKS.md
+/docs/
+/prompts/
+/scripts/
+/skills/
+/src/
+/tests/
+
+# Keep the model directory in the repo, but ignore future artifacts inside it.
+/model/*
+!/model/.gitkeep
